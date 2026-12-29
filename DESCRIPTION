@@ -1,0 +1,22 @@
+Package: CVFcentroid
+Type: Package
+Title: Centroid Analysis for Organizational Culture Assessment
+Version: 0.1.8
+Authors@R: person("Richard", "Kasa", role = c("aut", "cre"),
+    email = "kasa.richard@uni-bge.hu")
+Description: Classifies organizational subcultures from paired current and preferred
+    competing-values profiles. Computes positions, centroids, dispersion, and
+    change statistics and exports charts and tables. Implements Kasa (2025)
+    <doi:10.1057/s41599-025-05819-3>.
+License: GPL-3
+Encoding: UTF-8
+Depends: R (>= 4.1.0)
+Imports: dplyr, ggrepel, ggplot2, grid, gt, stats, svglite, tidyr,
+        utils, writexl
+Suggests: readxl
+NeedsCompilation: no
+Packaged: 2026-12-01 20:48:15 UTC; kasarichard
+Author: Richard Kasa [aut, cre]
+Maintainer: Richard Kasa <kasa.richard@uni-bge.hu>
+Repository: CRAN
+Date/Publication: 2026-12-29 16:10:16 UTC

@@ -1,0 +1,7 @@
+Please cite the original method article in publications that use CVFcentroid:
+
+Kasa R (2025). “Capturing blended subcultures through individual-level
+cultural vectors: a new method for competing values framework-driven
+organizational culture assessment instrument.” _Humanities and Social
+Sciences Communications_, *12*(1), 1626. doi:10.1057/s41599-025-05819-3
+<https://doi.org/10.1057/s41599-025-05819-3>.

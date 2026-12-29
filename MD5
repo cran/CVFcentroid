@@ -1,0 +1,17 @@
+fa9ca91932e3927a8c905ba166966afc *DESCRIPTION
+c0900046d8ccdf371ce3c9bafee0bec4 *NAMESPACE
+f2db3e2c8fb1703be1ff172082c4fdac *R/analyze.R
+6e1a9ff04b1bdb2fb44380279917e892 *R/export.R
+78e39f550bde7f02fe878a2ecb7fb669 *R/globals.R
+354291c48f10ad5499991e21ea33a4e2 *R/plots.R
+86474dc8d6581ff2f152d82a0aa8a3c7 *R/tables.R
+7fb139b9f4b0dc48409450a05e8280ad *R/validate.R
+9da540aad459041ad8d16dc54c7ed410 *README.md
+4454e632feb75ce4f508807d50b3b12f *build/partial.rdb
+99c7f6aecba38bca46b62074931c9d92 *inst/CITATION
+8bfb7a151c41288ed70e7d497783c03a *inst/please-cite-me.txt
+6deb97dc2c4d3003aee62092bf17557d *man/figures/logo-hex.png
+7edaa97fd05bf61968a38436c7e8f6a2 *man/figures/logo-mark.png
+638c1b6b81f0a083a0ae592573dc54db *man/ocai_analyze.Rd
+c4691a02e859c790e9fa20d7df3ce5ab *man/ocai_outputs.Rd
+8b8b70f714879f8ec1072b46f85c535f *tests/analysis.R

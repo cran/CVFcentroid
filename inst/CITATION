@@ -1,0 +1,13 @@
+bibentry(
+  bibtype = "Article",
+  key = "Kasa2025CVFcentroid",
+  header = "Please cite the original method article in publications that use CVFcentroid:",
+  title = "Capturing blended subcultures through individual-level cultural vectors: a new method for competing values framework-driven organizational culture assessment instrument",
+  author = person("Richard", "Kasa"),
+  journal = "Humanities and Social Sciences Communications",
+  year = "2025",
+  volume = "12",
+  number = "1",
+  pages = "1626",
+  doi = "10.1057/s41599-025-05819-3"
+)
